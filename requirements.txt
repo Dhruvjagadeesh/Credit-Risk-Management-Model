@@ -1,0 +1,10 @@
+pandas
+numpy
+tqdm
+catboost
+scikit-learn
+xgboost
+joblib
+tabulate
+rich
+psutil
